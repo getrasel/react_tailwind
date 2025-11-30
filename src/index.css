@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.cardbg {
+  background: linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.2) 100%
+  );
+}
+.heightcard {
+  height: calc(100vh - 488px);
+}
